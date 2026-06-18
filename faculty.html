@@ -1,0 +1,262 @@
+<!DOCTYPE html><html class="light" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Faculty Directory | Sociology Department</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#39485c",
+                    "surface": "#f9f9ff",
+                    "on-surface": "#121c2c",
+                    "on-primary-fixed": "#001b3c",
+                    "surface-dim": "#d0daf0",
+                    "surface-bright": "#f9f9ff",
+                    "secondary-fixed-dim": "#c1c7cf",
+                    "on-tertiary-fixed": "#0d1c2e",
+                    "outline-variant": "#c4c6cf",
+                    "on-primary": "#ffffff",
+                    "surface-container": "#e7eeff",
+                    "on-secondary-fixed": "#161c22",
+                    "on-secondary-container": "#5f656c",
+                    "tertiary-container": "#28374a",
+                    "surface-container-highest": "#d9e3f9",
+                    "inverse-primary": "#adc7f7",
+                    "on-error-container": "#93000a",
+                    "secondary": "#595f66",
+                    "secondary-fixed": "#dde3eb",
+                    "on-primary-container": "#86a0cd",
+                    "on-background": "#121c2c",
+                    "background": "#f9f9ff",
+                    "on-tertiary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "surface-container-high": "#dee8ff",
+                    "outline": "#74777f",
+                    "inverse-on-surface": "#ebf1ff",
+                    "primary": "#002045",
+                    "on-surface-variant": "#43474e",
+                    "on-secondary": "#ffffff",
+                    "primary-container": "#1a365d",
+                    "on-primary-fixed-variant": "#2d476f",
+                    "on-secondary-fixed-variant": "#41474e",
+                    "secondary-container": "#dde3eb",
+                    "surface-variant": "#d9e3f9",
+                    "surface-container-low": "#f0f3ff",
+                    "primary-fixed-dim": "#adc7f7",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed": "#d4e4fc",
+                    "tertiary": "#122234",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#273141",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-container": "#91a0b7",
+                    "surface-tint": "#455f88",
+                    "primary-fixed": "#d6e3ff",
+                    "tertiary-fixed-dim": "#b8c8e0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "48px",
+                    "unit": "4px",
+                    "md": "16px",
+                    "lg": "24px",
+                    "content-max": "720px",
+                    "container-max": "1100px",
+                    "xxl": "80px",
+                    "sm": "8px",
+                    "gutter": "24px",
+                    "xs": "4px"
+            },
+            "fontFamily": {
+                    "caption": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "headline-lg": ["Playfair Display"],
+                    "label-md": ["Inter"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Playfair Display"],
+                    "body-sm": ["Inter"],
+                    "headline-sm": ["Playfair Display"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "caption": ["13px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "label-lg": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "label-md": ["12px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "display-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.7", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "body-sm": ["14px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-sm": ["20px", {"lineHeight": "1.5", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .faculty-card:hover .faculty-image {
+            filter: grayscale(0%);
+            transform: scale(1.02);
+        }
+        .faculty-image {
+            filter: grayscale(100%);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container font-body-md">
+<!-- TopNavBar -->
+<header class="w-full top-0 bg-surface border-b border-outline-variant z-50 sticky">
+<div class="flex justify-between items-center w-full px-lg py-md max-w-container-max mx-auto">
+<a href="index.html" class="flex items-center gap-3 hover:opacity-80 transition-opacity">
+<div class="h-[40px] w-auto">
+<img alt="Sociology Department Logo" class="h-full w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBISYQdJnA9KbCCjYqCG6w2Erj8oAZV14cvrG6wHcQMBoymZ9A1iCxhk_ZOkeY5GzHhWh1XhHE3uZnFUgLCnojfnDEdJLsvRC6epNcKPp5ezxp6iUceXb2SCwx1jml9A2on7ojgOcmymAu0gMItgUFQkWRdsPU7HqTcc01ijkMtYgoTk8vhH9gn_A9HNrveoLaw-SX4_gGQxDNGS9LHntaQfmVRX5YcZeTXnY5Tnjsh397M_XlbkPs-gwH9BpqY5DbUO9Mb2Qis5NMq">
+</div>
+<span class="text-headline-sm font-headline-sm font-bold text-primary">
+        Sociology Department
+    </span>
+</a>
+<nav class="hidden md:flex items-center space-x-lg">
+<a class="text-label-lg font-label-lg text-secondary hover:text-primary transition-colors duration-200" href="index.html">Research</a>
+<a class="text-label-lg font-label-lg text-primary border-b-2 border-primary pb-1" href="faculty.html">Faculty</a>
+<a class="text-label-lg font-label-lg text-secondary hover:text-primary transition-colors duration-200" href="publications.html">Publications</a>
+<a class="text-label-lg font-label-lg text-secondary hover:text-primary transition-colors duration-200" href="about.html">About</a>
+</nav>
+<div class="flex items-center space-x-md">
+<button class="text-primary hover:opacity-80 transition-all duration-200">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="bg-primary-container text-on-primary text-label-lg font-label-lg px-lg py-sm rounded-none hover:opacity-90 transition-all">
+                    Contact Us
+                </button>
+</div>
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-lg py-xxl">
+<!-- Section Header -->
+<div class="mb-xxl border-l-4 border-primary pl-lg">
+<h1 class="text-display-lg font-display-lg text-primary mb-sm">Our Faculty</h1>
+<p class="text-body-lg font-body-lg text-secondary max-w-content-max">
+                The Sociology Department is home to world-renowned scholars dedicated to understanding social structures, human interaction, and global change through rigorous empirical research.
+            </p>
+</div>
+<!-- Faculty Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg">
+<!-- Faculty Card 1 -->
+<div class="faculty-card border border-outline-variant bg-surface-container-lowest overflow-hidden transition-all duration-300" style="transition: border-color 0.3s;">
+<div class="aspect-[4/5] bg-surface-container-highest overflow-hidden">
+<img alt="Dr. P. Badhariya Beegum" class="faculty-image w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpyXj2mflTxDXxpKh1g2eFQ_V1uUgg94bl_wOg96IZJHA2TLq-c3wIa0LBUP-1otpimKKI0w2qAXPMF22ASZmngP8UfitadZraJHn59rmCSosIjXZ3fDn3sPRouHNqX2JKcTDIHbf-Ti96fCvVKt51CkbEEFdq3rXS4CA34US6fNkwtJXaft608jqBpaRohGt2AuhRc_XSVmNLyzTDQDnyQzi7N_rEOVpnxFqk3ICeKzwFDuhwms96ni0c8BA9C7_nHM_JKZ-i4qkldRU">
+</div>
+<div class="p-lg">
+<h2 class="text-headline-sm font-headline-sm text-primary mb-1">Dr. P. Badhariya Beegum</h2>
+<p class="text-label-md font-label-md text-secondary uppercase tracking-wider mb-md">Assistant Professor</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant mb-lg">
+                Research focuses on spatial inequality, gentrification in post-industrial cities, and the social impact of public transport networks.
+            </p>
+<div class="flex flex-wrap gap-xs">
+<span class="bg-surface-container px-sm py-1 text-caption font-caption text-secondary">Urban Studies</span>
+<span class="bg-surface-container px-sm py-1 text-caption font-caption text-secondary">Inequality</span>
+</div>
+</div>
+</div>
+<!-- Faculty Card 2 -->
+<div class="faculty-card border border-outline-variant bg-surface-container-lowest overflow-hidden transition-all duration-300" style="transition: border-color 0.3s;">
+<div class="aspect-[4/5] bg-surface-container-highest overflow-hidden">
+<img alt="Dr. Shilujas M" class="faculty-image w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCH4CUka2Y3DkLpVMWT2_RTBbDqa9gUOQvAYorbh2d95EnHhEXTNL8WUmAraemGZ_RgRu1hY6-6pmAbcZ7pCoPQLg-BYL7aE5GdW_PbsV-ASJR3mdc1jz26v42TTVUx0UuOmRLhDILCd00_XUSU6eyhSmJFBs3Qol1AST8Vf6ZwlDuNilhosM8Y6I6x630HlvdrywdQMUEpk3-VSFl9iMYkJCkjF1hqe7cfOmu19C2KW0-PE7sIgA-PflEoKSe5OmE9Gm42_9tJO4OFdaY">
+</div>
+<div class="p-lg">
+<h2 class="text-headline-sm font-headline-sm text-primary mb-1">Dr. Shilujas M</h2>
+<p class="text-label-md font-label-md text-secondary uppercase tracking-wider mb-md">Assistant Professor and Head</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant mb-lg">
+                Specializes in digital democracy, social movements in the age of social media, and the sociology of surveillance.
+            </p>
+<div class="flex flex-wrap gap-xs">
+<span class="bg-surface-container px-sm py-1 text-caption font-caption text-secondary">Digital Media</span>
+<span class="bg-surface-container px-sm py-1 text-caption font-caption text-secondary">Political Theory</span>
+</div>
+</div>
+</div>
+<!-- Faculty Card 3 -->
+<div class="faculty-card border border-outline-variant bg-surface-container-lowest overflow-hidden transition-all duration-300" style="transition: border-color 0.3s;">
+<div class="aspect-[4/5] bg-surface-container-highest overflow-hidden">
+<img alt="Assistant Professor(c)" class="faculty-image w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATI315YhAy95mMVWBGCh-fdjqenR57s1sSgMzR7FOo5QbXw2ChuXpUWxgUqxz4y8zP-QZ40bK-GeBvPMHYqWbmfCTYh8LBuNW_rhJmJoufk1GISC1ATIxPi4fO0PimCfzmVWArh89Zca_Xu82KdRmyx1clRJ60nWYzwQodH1u7S1QBdg7InDDuBzpMeC7dmMunBBqwdxgoZz13X_gV9f9zR0vlLJpM5mRmp2KpknfiI14Vd-y0ukBMf52zb4DUnMtmHEp-oNwlc2if4os">
+</div>
+<div class="p-lg">
+<h2 class="text-headline-sm font-headline-sm text-primary mb-1">Dr. Mohamed Musthafa K.T.</h2>
+<p class="text-label-md font-label-md text-secondary uppercase tracking-wider mb-md">Assistant Professor(c)</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant mb-lg">
+                Examines the historical development of sociological theory, with a particular focus on the works of Durkheim and Weber.
+            </p>
+<div class="flex flex-wrap gap-xs">
+<span class="bg-surface-container px-sm py-1 text-caption font-caption text-secondary">Classical Theory</span>
+<span class="bg-surface-container px-sm py-1 text-caption font-caption text-secondary">History</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Join Us Banner -->
+<section class="mt-xxl bg-primary px-xl py-xxl text-center">
+<h3 class="text-headline-lg font-headline-lg text-on-primary mb-md">Interested in Research Collaboration?</h3>
+<p class="text-body-lg font-body-lg text-on-primary-container max-w-content-max mx-auto mb-lg">
+                Our faculty members are always looking for potential research partners, visiting scholars, and exceptional doctoral candidates.
+            </p>
+<button class="border border-on-primary text-on-primary px-xl py-md text-label-lg font-label-lg hover:bg-on-primary hover:text-primary transition-all">
+                VIEW RESEARCH LABS
+            </button>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface border-t border-outline-variant">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-lg py-xl max-w-container-max mx-auto space-y-md md:space-y-0">
+<div class="flex flex-col items-center md:items-start">
+<span class="text-label-lg font-label-lg font-bold text-primary mb-xs">Sociology Department</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant">© 2024 University Sociology Department. All rights reserved.</span>
+</div>
+<div class="flex space-x-lg">
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary underline transition-all" href="#">Privacy Policy</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary underline transition-all" href="#">Accessibility</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary underline transition-all" href="#">Directory</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary underline transition-all" href="#">Giving</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for faculty card hover
+        document.querySelectorAll('.faculty-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.borderColor = '#002045'; // Matching primary color from theme
+                card.style.transition = 'border-color 0.3s ease';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.borderColor = '';
+            });
+        });
+    </script>
+
+
+
+
+</body></html>

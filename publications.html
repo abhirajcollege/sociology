@@ -1,0 +1,348 @@
+<!DOCTYPE html><html class="light" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Publications | Sociology Department</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#39485c",
+                    "surface": "#f9f9ff",
+                    "on-surface": "#121c2c",
+                    "on-primary-fixed": "#001b3c",
+                    "surface-dim": "#d0daf0",
+                    "surface-bright": "#f9f9ff",
+                    "secondary-fixed-dim": "#c1c7cf",
+                    "on-tertiary-fixed": "#0d1c2e",
+                    "outline-variant": "#c4c6cf",
+                    "on-primary": "#ffffff",
+                    "surface-container": "#e7eeff",
+                    "on-secondary-fixed": "#161c22",
+                    "on-secondary-container": "#5f656c",
+                    "tertiary-container": "#28374a",
+                    "surface-container-highest": "#d9e3f9",
+                    "inverse-primary": "#adc7f7",
+                    "on-error-container": "#93000a",
+                    "secondary": "#595f66",
+                    "secondary-fixed": "#dde3eb",
+                    "on-primary-container": "#86a0cd",
+                    "on-background": "#121c2c",
+                    "background": "#f9f9ff",
+                    "on-tertiary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "surface-container-high": "#dee8ff",
+                    "outline": "#74777f",
+                    "inverse-on-surface": "#ebf1ff",
+                    "primary": "#002045",
+                    "on-surface-variant": "#43474e",
+                    "on-secondary": "#ffffff",
+                    "primary-container": "#1a365d",
+                    "on-primary-fixed-variant": "#2d476f",
+                    "on-secondary-fixed-variant": "#41474e",
+                    "secondary-container": "#dde3eb",
+                    "surface-variant": "#d9e3f9",
+                    "surface-container-low": "#f0f3ff",
+                    "primary-fixed-dim": "#adc7f7",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed": "#d4e4fc",
+                    "tertiary": "#122234",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#273141",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-container": "#91a0b7",
+                    "surface-tint": "#455f88",
+                    "primary-fixed": "#d6e3ff",
+                    "tertiary-fixed-dim": "#b8c8e0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "48px",
+                    "unit": "4px",
+                    "md": "16px",
+                    "lg": "24px",
+                    "content-max": "720px",
+                    "container-max": "1100px",
+                    "xxl": "80px",
+                    "sm": "8px",
+                    "gutter": "24px",
+                    "xs": "4px"
+            },
+            "fontFamily": {
+                    "caption": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "headline-lg": ["Playfair Display"],
+                    "label-md": ["Inter"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Playfair Display"],
+                    "body-sm": ["Inter"],
+                    "headline-sm": ["Playfair Display"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "caption": ["13px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "label-lg": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "label-md": ["12px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "display-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.7", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "body-sm": ["14px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-sm": ["20px", {"lineHeight": "1.5", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f9f9ff; }
+        .headline-font { font-family: 'Playfair Display', serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .publication-card { transition: transform 0.2s ease, border-color 0.2s ease; }
+        .publication-card:hover { border-color: #002045; }
+    </style>
+</head>
+<body class="text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Top Navigation Bar -->
+<header class="w-full top-0 bg-surface border-b border-outline-variant z-50 sticky">
+<nav class="flex justify-between items-center w-full px-lg py-md max-w-container-max mx-auto">
+<a href="index.html" class="flex items-center gap-sm text-headline-sm font-headline-sm font-bold text-primary hover:opacity-90 transition-opacity">
+    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBISYQdJnA9KbCCjYqCG6w2Erj8oAZV14cvrG6wHcQMBoymZ9A1iCxhk_ZOkeY5GzHhWh1XhHE3uZnFUgLCnojfnDEdJLsvRC6epNcKPp5ezxp6iUceXb2SCwx1jml9A2on7ojgOcmymAu0gMItgUFQkWRdsPU7HqTcc01ijkMtYgoTk8vhH9gn_A9HNrveoLaw-SX4_gGQxDNGS9LHntaQfmVRX5YcZeTXnY5Tnjsh397M_XlbkPs-gwH9BpqY5DbUO9Mb2Qis5NMq" alt="Sociology Department Logo" class="h-10 w-auto flex-shrink-0">
+    <span class="">Sociology Department</span>
+</a>
+<div class="hidden md:flex items-center space-x-lg">
+<a class="text-secondary hover:text-primary transition-colors duration-200 font-label-lg text-label-lg" href="index.html">Research</a>
+<a class="text-secondary hover:text-primary transition-colors duration-200 font-label-lg text-label-lg" href="faculty.html">Faculty</a>
+<a class="text-primary border-b-2 border-primary pb-1 font-label-lg text-label-lg" href="publications.html">Publications</a>
+<a class="text-secondary hover:text-primary transition-colors duration-200 font-label-lg text-label-lg" href="about.html">About</a>
+<button class="bg-primary-container text-on-primary px-lg py-sm font-label-lg text-label-lg transition-all active:opacity-80">
+                    Contact Us
+                </button>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</nav>
+</header>
+<main class="max-w-container-max mx-auto px-lg py-xxl">
+<!-- Hero / Header Section -->
+<header class="mb-xl border-b border-outline-variant pb-lg">
+<h1 class="font-headline-lg text-headline-lg text-primary mb-sm">Recent Publications</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-content-max">
+                The Department of Sociology contributes significantly to contemporary discourse through scholarly books, peer-reviewed journals, and technical white papers.
+            </p>
+</header>
+<div class="flex flex-col lg:flex-row gap-gutter">
+<!-- Filter Sidebar -->
+<aside class="w-full lg:w-64 flex-shrink-0 space-y-lg">
+<div class="space-y-sm">
+<h3 class="font-label-lg text-label-lg text-primary uppercase tracking-wider">Search</h3>
+<div class="relative">
+<input class="w-full bg-transparent border-0 border-b border-outline text-body-sm font-body-sm py-xs focus:ring-0 focus:border-primary transition-colors" placeholder="Keyword, author..." type="text">
+<span class="material-symbols-outlined absolute right-0 top-1 text-on-surface-variant text-sm" data-icon="search">search</span>
+</div>
+</div>
+<div class="space-y-sm">
+<h3 class="font-label-lg text-label-lg text-primary uppercase tracking-wider">Category</h3>
+<ul class="space-y-xs font-label-md text-label-md text-on-surface-variant">
+<li class="flex items-center justify-between group cursor-pointer hover:text-primary">
+<span class="">All Publications</span>
+<span class="bg-surface-container px-2 py-0.5 rounded-full text-[10px]">48</span>
+</li>
+<li class="flex items-center justify-between group cursor-pointer hover:text-primary">
+<span class="">Books</span>
+<span class="bg-surface-container px-2 py-0.5 rounded-full text-[10px]">12</span>
+</li>
+<li class="flex items-center justify-between group cursor-pointer hover:text-primary">
+<span class="">Journal Articles</span>
+<span class="bg-surface-container px-2 py-0.5 rounded-full text-[10px]">24</span>
+</li>
+<li class="flex items-center justify-between group cursor-pointer hover:text-primary">
+<span class="">Working Papers</span>
+<span class="bg-surface-container px-2 py-0.5 rounded-full text-[10px]">8</span>
+</li>
+</ul>
+</div>
+<div class="space-y-sm">
+<h3 class="font-label-lg text-label-lg text-primary uppercase tracking-wider">Year</h3>
+<select class="w-full bg-transparent border border-outline-variant text-label-md font-label-md py-sm px-sm focus:ring-0 focus:border-primary">
+<option>2024</option>
+<option>2023</option>
+<option>2022</option>
+<option>Archive</option>
+</select>
+</div>
+</aside>
+<!-- Publications List -->
+<section class="flex-grow space-y-md">
+<!-- Publication Entry 1: Book -->
+<article class="publication-card p-lg border border-outline-variant bg-surface-container-lowest flex flex-col md:flex-row gap-lg">
+<div class="w-full md:w-32 h-44 flex-shrink-0 bg-surface-container overflow-hidden">
+<div class="w-full h-full bg-cover bg-center" data-alt="A professional and minimalist book cover design for a sociology textbook titled 'Urban Paradigms'. The cover features a clean, high-contrast black and white architectural photography of a modern city intersection. The typography is elegant and scholarly, using serif fonts in Academic Blue and deep charcoal. The lighting is crisp and academic, set against a pristine light-mode background." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCWVNQoe5QQd6EKUreR2S1QgR8qnX3qjdvOaAC5Y1KpzcYVVl6szd6IE3jNIlD4yBLl05BKXuDg8lPSu35UnNgbs4cxZH-8r7B4-8-zZIPsj1RHo9WXfEQSgwL_kyIH6CnRbGl6yLbJ5mWzfA0ODJAtjcbAMCGJ0n13x1koGttSoB8ncpdwnz1QQDqMs_NWsle9-pLMZwCqJgetypoz3RL2lq0CPVNP8AnTEn0RjZ4aAUlzquP6HhpDQBg2R7RMzIfZZkRxa3PZrjk2')"></div>
+</div>
+<div class="flex-grow flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-sm mb-xs">
+<span class="bg-surface-variant text-on-surface-variant px-sm py-1 text-[10px] uppercase font-bold tracking-tighter">Book</span>
+<span class="font-label-md text-label-md text-outline">2024</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-primary mb-xs">Urban Paradigms: The Sociology of Modern Megacities</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md">
+                                Authors: <span class="text-on-surface font-medium">Dr. Elena Rostova</span>, <span class="text-on-surface font-medium">Prof. Julian Thorne</span>
+</p>
+<p class="font-body-md text-body-md text-on-surface line-clamp-2">
+                                An exhaustive study on the evolving social structures within emerging global megacities, focusing on digital integration and economic disparities.
+                            </p>
+</div>
+<div class="mt-lg">
+<a class="text-primary font-label-lg text-label-lg hover:underline inline-flex items-center gap-xs" href="#">
+                                View Details
+                                <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Publication Entry 2: Journal -->
+<article class="publication-card p-lg border border-outline-variant bg-surface-container-lowest flex flex-col md:flex-row gap-lg">
+<div class="w-full md:w-32 h-44 flex-shrink-0 bg-surface-container flex items-center justify-center border-r border-outline-variant">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="article">article</span>
+</div>
+<div class="flex-grow flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-sm mb-xs">
+<span class="bg-surface-variant text-on-surface-variant px-sm py-1 text-[10px] uppercase font-bold tracking-tighter">Journal Article</span>
+<span class="font-label-md text-label-md text-outline">2023</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-primary mb-xs">Digital Inequality in Rural Education Systems</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md">
+                                Published in: <span class="italic">The American Journal of Sociological Inquiry</span>
+<br>
+                                Author: <span class="text-on-surface font-medium">Dr. Marcus Vance</span>
+</p>
+<p class="font-body-md text-body-md text-on-surface line-clamp-2">
+                                Investigating the gap between urban and rural connectivity and its impact on social mobility among secondary students in the Midwest.
+                            </p>
+</div>
+<div class="mt-lg">
+<a class="text-primary font-label-lg text-label-lg hover:underline inline-flex items-center gap-xs" href="#">
+                                View Details
+                                <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Publication Entry 3: Paper -->
+<article class="publication-card p-lg border border-outline-variant bg-surface-container-lowest flex flex-col md:flex-row gap-lg">
+<div class="w-full md:w-32 h-44 flex-shrink-0 bg-surface-container flex items-center justify-center border-r border-outline-variant">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="description">description</span>
+</div>
+<div class="flex-grow flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-sm mb-xs">
+<span class="bg-surface-variant text-on-surface-variant px-sm py-1 text-[10px] uppercase font-bold tracking-tighter">Working Paper</span>
+<span class="font-label-md text-label-md text-outline">2023</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-primary mb-xs">Post-Pandemic Labor Markets: A Sociological Perspective</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md">
+                                Authors: <span class="text-on-surface font-medium">Dr. Sarah Jenkins</span>, <span class="text-on-surface font-medium">Liam O'Connell</span>
+</p>
+<p class="font-body-md text-body-md text-on-surface line-clamp-2">
+                                Preliminary findings on the long-term shifts in remote work culture and the blurring lines between domestic and professional spaces.
+                            </p>
+</div>
+<div class="mt-lg">
+<a class="text-primary font-label-lg text-label-lg hover:underline inline-flex items-center gap-xs" href="#">
+                                View Details
+                                <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Pagination -->
+<nav class="flex items-center justify-center py-xl gap-md">
+<button class="w-10 h-10 border border-outline-variant flex items-center justify-center text-primary hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="w-10 h-10 bg-primary text-on-primary flex items-center justify-center font-label-lg">1</button>
+<button class="w-10 h-10 border border-outline-variant flex items-center justify-center text-primary hover:bg-surface-container transition-colors font-label-lg">2</button>
+<button class="w-10 h-10 border border-outline-variant flex items-center justify-center text-primary hover:bg-surface-container transition-colors font-label-lg">3</button>
+<button class="w-10 h-10 border border-outline-variant flex items-center justify-center text-primary hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</nav>
+</section>
+</div>
+</main>
+<!-- Highlighted Research Spotlight (Bento style insert) -->
+<section class="bg-primary-container py-xxl">
+<div class="max-w-container-max mx-auto px-lg">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-lg items-center">
+<div class="md:col-span-7 space-y-md">
+<h2 class="font-headline-lg text-headline-lg text-on-primary">Research Highlight: <br>Environmental Justice</h2>
+<p class="font-body-lg text-body-lg text-on-primary-container max-w-lg">
+                        The recent symposium findings on climate change impact on marginalized coastal communities has been published in a special edition of Global Sociological Review.
+                    </p>
+<div class="flex gap-md">
+<button class="bg-on-primary text-primary px-lg py-sm font-label-lg text-label-lg">Read Publication</button>
+<button class="border border-on-primary text-on-primary px-lg py-sm font-label-lg text-label-lg">View Project</button>
+</div>
+</div>
+<div class="md:col-span-5 aspect-square relative group">
+<div class="absolute inset-0 border border-on-primary-container -m-4"></div>
+<div class="w-full h-full bg-cover bg-center" data-alt="A powerful sociological documentary style photograph showing a coastline with mixed residential and industrial infrastructure. The image is shot with high artistic clarity, featuring dramatic lighting that emphasizes textures of concrete and sand. The color grading is sophisticated with muted blues and earth tones, fitting a high-end academic publication. The mood is contemplative and serious." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAHZMHFXVaf_zmp4YJD_bG9VpiWEaH-3DPT8dBl_vD-n3WA86dA6H9IuFAsBcHV2a9ihmPAoJQMBxHe7wX69ZfPf39EsKFkcX-b3aW68jelLTkFr2BRD67XVIC4sH2ok1jxAnPUz50kKngJbpIt1kggFimZkD8h1BQtU1zh8ve-W5_fTy7LwnrAfdR-axlHmHBCHIMWihdmSy4lyM96tyzJxmqP0xbVmu62w2-TdBJjTqOyWj3ASogj8BnXZHL-b5ZmfJU9yHME8vMw')"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full bg-surface border-t border-outline-variant">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-lg py-xl max-w-container-max mx-auto space-y-md md:space-y-0">
+<div class="flex flex-col items-center md:items-start space-y-xs">
+<div class="text-label-lg font-label-lg font-bold text-primary">Sociology Department</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">© 2024 University Sociology Department. All rights reserved.</p>
+</div>
+<div class="flex space-x-lg">
+<a class="text-on-surface-variant hover:text-primary hover:underline transition-all font-label-md text-label-md" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary hover:underline transition-all font-label-md text-label-md" href="#">Accessibility</a>
+<a class="text-on-surface-variant hover:text-primary hover:underline transition-all font-label-md text-label-md" href="#">Directory</a>
+<a class="text-on-surface-variant hover:text-primary hover:underline transition-all font-label-md text-label-md" href="#">Giving</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple search interaction
+        const searchInput = document.querySelector('input[type="text"]');
+        searchInput.addEventListener('focus', () => {
+            searchInput.parentElement.classList.add('border-primary');
+        });
+        searchInput.addEventListener('blur', () => {
+            searchInput.parentElement.classList.remove('border-primary');
+        });
+
+        // Simple hover effect for cards
+        const cards = document.querySelectorAll('.publication-card');
+        cards.forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.backgroundColor = '#f0f3ff';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.backgroundColor = '#ffffff';
+            });
+        });
+    </script>
+</body></html>
